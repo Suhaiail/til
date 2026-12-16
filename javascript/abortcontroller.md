@@ -1,6 +1,6 @@
 # AbortController
 
-> Learned: 2026-11-30
+> Learned: 2026-12-16
 
 Use `AbortController` to cancel fetch requests:
 ```javascript
