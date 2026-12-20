@@ -67,3 +67,4 @@ Short notes on things I learn day to day.
 - [2026-12-16] **javascript**: AbortController
 - [2026-12-18] **python**: Structural pattern matching
 - [2026-12-19] **sql**: Window functions
+- [2026-12-20] **linux**: Systemd journal
