@@ -69,3 +69,4 @@ Short notes on things I learn day to day.
 - [2026-12-19] **sql**: Window functions
 - [2026-12-20] **linux**: Systemd journal
 - [2026-12-20] **docker**: BuildKit secrets
+- [2026-12-20] **linux**: Watch command
